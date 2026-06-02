@@ -1,15 +1,16 @@
 function moveProject(){
 
     document
-        .getElementById("projects")
+        .getElementById("project")
         .scrollIntoView({
             behavior: "smooth"
         });
+
 }
 
-const fadeElements = document.querySelectorAll('.fade-in');
+const fadeElements = document.querySelectorAll(".fade-in");
 
-window.addEventListener('scroll', () => {
+window.addEventListener("scroll", () => {
 
     fadeElements.forEach(element => {
 
@@ -18,7 +19,11 @@ window.addEventListener('scroll', () => {
         const screenPosition = window.innerHeight / 1.2;
 
         if(position < screenPosition){
-            element.classList.add('show');
+            element.classList.add("show");
         }
+
     });
+
 });
+
+window.dispatchEvent(new Event("scroll"));
